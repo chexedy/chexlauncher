@@ -19,26 +19,25 @@ int main()
     InitWindow(screenWidth, screenHeight, "chexLauncher");
     SetTargetFPS(60);
 
-    GameScreen currentScreen = TITLE;
+    Rectangle gameList = {
+        120,
+        95,
+        960,
+        540,
+    };
 
+    Rectangle StartFishingFrenzy = {
+        698,
+        130,
+        300,
+        67.5,
+    };
+
+    GameScreen currentScreen = TITLE;
     FishingFrenzy FishingFrenzy;
 
     while (!WindowShouldClose())
     {
-        Rectangle gameList = {
-            120,
-            95,
-            960,
-            540,
-        };
-
-        Rectangle StartFishingFrenzy = {
-            698,
-            130,
-            300,
-            67.5,
-        };
-
         switch (currentScreen)
         {
         case TITLE:
@@ -129,7 +128,6 @@ int main()
         case FISHINGFRENZY:
         {
             BeginDrawing();
-            printf("Test/n");
             FishingFrenzy.draw();
         }
         break;

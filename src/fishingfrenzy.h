@@ -11,7 +11,8 @@ public:
 private:
     int player1;
     int player2;
-    int time;
     int finished;
+
+    // 0 = Starting Timer, 1 = Game is Playing, 2 = Results Screen
     int countdown;
 };
